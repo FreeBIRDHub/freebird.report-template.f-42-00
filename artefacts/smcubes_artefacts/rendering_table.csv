@@ -1,0 +1,2 @@
+MAINTENANCE_AGENCY_ID,TABLE_ID,NAME,CODE,DESCRIPTION,HAS_OPEN_COLUMNS,HAS_OPEN_ROWS,HAS_OPEN_SHEETS,VALID_FROM,VALID_TO
+FREEBIRD,F_42.00,Tangible and intangible assets: carrying amount by measurement method,F_42.00,Tangible and intangible assets: carrying amount by measurement method,False,False,False,2026-03-01,9999-12-31
